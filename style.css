@@ -1,0 +1,39 @@
+body {
+    height: 100vh;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 500;
+    text-align: center;
+}
+
+header {
+    background: #9be7f2;
+    height: 120px;
+}
+
+nav {
+    width: 300px;
+    height: 60px;
+    background: #7b88e6;
+    margin: 0 auto; 
+}
+
+main {
+    width: 70%;
+    height: 60vh;
+    background: #6ee3ec;
+    float: left; 
+}
+
+aside {
+    width: 30%;
+    height: 60vh;
+    background: #e6e1e1;
+    float: right;
+}
+
+footer {
+    clear: both;
+    background: #d59adf;
+    height: 100px;
+}
